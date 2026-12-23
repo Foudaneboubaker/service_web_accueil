@@ -37,3 +37,10 @@ article{
   direction: ltr;  /*english direction*/
   unicode-bidi: bidi-override;
 }
+.finp{
+  background-color: #0b6fbf;
+  color: white;
+  width: 100vw;
+  height: 10vh;
+  border-radius: 1vmin;
+}
