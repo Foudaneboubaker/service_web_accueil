@@ -5,3 +5,24 @@ header {
   color: white;
   border-radius: 1vmin;
 }
+.hero{
+  width: 90vw ;
+  height: 40vh;
+  background-color: #ffffff;
+  color: #0b6fbf;
+  border-radius: 2vmin;
+}
+.hero h2{
+  font-size: 1.8rem;
+}
+.hero p{
+  font-size: 1rem;
+}
+article{
+  width: 80vmin;
+  height: 15vh;
+  border-radius: 1.2vmin;
+  text-align: right;
+  background-color: #e6f2ff;
+  color: #0b6fbf;
+}
